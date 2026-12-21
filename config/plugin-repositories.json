@@ -1,11 +1,6 @@
 {
   "schemaVersion": 1,
-  "enabled": true,
+  "enabled": false,
   "allowInsecureSources": false,
-  "repositories": [
-    {
-      "url": "https://raw.githubusercontent.com/CabbirdAP/Cabbird/main/pluginmaster.json",
-      "enabled": true
-    }
-  ]
+  "repositories": []
 }

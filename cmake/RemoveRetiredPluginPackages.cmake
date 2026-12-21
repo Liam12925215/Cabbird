@@ -4,7 +4,67 @@ if(NOT CABBIRD_PLUGIN_ROOT)
     message(FATAL_ERROR "Retired package cleanup requires a plugin root")
 endif()
 file(REAL_PATH "${CABBIRD_PLUGIN_ROOT}" cabbird_plugin_root)
-foreach(cabbird_retired_package IN ITEMS DormOutfit AppearanceTools SpecialDormOutfit SpecialOutfit)
+foreach(cabbird_retired_package IN ITEMS
+    AlwaysCrit
+    AppearanceTools
+    AutoLoot
+    AutoPuzzle
+    AutoShop
+    BackgroundMute
+    BetterPose
+    BossKibo
+    BuffTools
+    CameraTools
+    CaptureBook
+    CharacterScale
+    Collectibles
+    CombatTools
+    DamageReplay
+    DamageStats
+    DormOutfit
+    EasyRotation
+    EggHud
+    EntityOverlay
+    EntityTeleport
+    EquipHelper
+    ExplorationTools
+    FakeUID
+    FirstPerson
+    FpsUnlock
+    FreeFlight
+    GachaTracker
+    GlobalSpeed
+    GodMode
+    HomeAutomation
+    HomeInventory
+    HomeKiboPlanner
+    KeepOneHp
+    KiboEggScanner
+    KiboOrganize
+    KiboRelease
+    KiboSkillAuto
+    LuaConsole
+    MapMarkers
+    ModelSwap
+    MoveSpeed
+    NoCameraFade
+    NoSkillCD
+    ObjectInspector
+    PartsHide
+    PlayerCoords
+    PlayerTeleport
+    Radar
+    RouteCapture
+    SpecialAppearanceandOpacity
+    SpecialDormOutfit
+    SpecialKiboMarkers
+    SpecialOutfit
+    StatusBar
+    StoryTools
+    TrialKibo
+    UnityDump
+    WorkKibo
+    WorldTools)
     set(cabbird_package "${cabbird_plugin_root}/${cabbird_retired_package}")
     if(NOT EXISTS "${cabbird_package}" AND NOT IS_SYMLINK "${cabbird_package}")
         continue()
